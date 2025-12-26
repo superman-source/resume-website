@@ -1,0 +1,6 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#f0f0f0"/>
+  <circle cx="150" cy="120" r="50" fill="#ccc"/>
+  <ellipse cx="150" cy="220" rx="80" ry="60" fill="#ccc"/>
+  <text x="150" y="160" text-anchor="middle" fill="#999" font-family="Arial, sans-serif" font-size="14">个人照片</text>
+</svg>
